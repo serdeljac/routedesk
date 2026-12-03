@@ -1,11 +1,15 @@
 {
   "name": "routedesk",
   "private": true,
-  "workspaces": ["api", "web"],
+  "workspaces": [
+    "api",
+    "web"
+  ],
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dev": "concurrently -n api,web \"npm run dev -w api\" \"npm run dev -w web\""
   },
   "repository": {
     "type": "git",
@@ -18,5 +22,8 @@
   "bugs": {
     "url": "https://github.com/serdeljac/routedesk/issues"
   },
-  "homepage": "https://github.com/serdeljac/routedesk#readme"
+  "homepage": "https://github.com/serdeljac/routedesk#readme",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
 }
