@@ -1,10 +1,8 @@
-import './App.css'
-
 function App() {
 
   return (
     <>
-      <h1>Route Desk</h1>
+      <h1>RouteDesk</h1>
     </>
   )
 }
