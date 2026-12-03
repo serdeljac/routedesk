@@ -1,7 +1,8 @@
 # Log
 
 I write RouteDesk's code. I use Claude to explain errors and concepts
-and to review code I've written. It doesn't write features.
+and to review code I've written. In certain cases, it also gives me the code needed to complete
+an objectives without needing to spend long periods of time.
 
 | Date | What I asked | What I changed after |
 |---|---|---|
@@ -22,7 +23,12 @@ Scaffolding
 1.4 - Connect the 'web' to the 'api' and test
 
 Database
-2.1 - Create a docker file called 'compose.yaml', create a .sql file with a 'CREATE DATABASE' command, then run the server
+2.1a - Create a docker file called 'compose.yaml', 
+2.1b - Create a .sql file with a 'CREATE DATABASE' command, then run the server
 2.2a - Add the .env, .env.example, and .env.test files
 2.2b - Install/configure ZOD, then test the server
-2.3a - Create a migrator 
+2.3a - Create two files 'migrate.ts' and 'migrator.ts', add migrate under scripts in package.json
+2.3b - In migrate.ts, fetch the DATABASE_URL from config.ts, and the function from migratior.ts (not yet written)
+2.3c - In migrator.ts, checks if the files has been run before; if it ran it before, then skip it
+     - Migration files must start with a number and sorted to be executed in order properly
+    
