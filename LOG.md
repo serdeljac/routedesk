@@ -4,6 +4,10 @@ I write RouteDesk's code. I use Claude to explain errors and concepts
 and to review code I've written. In certain cases, it also gives me the code needed to complete
 an objectives without needing to spend long periods of time.
 
+Some Claude helper prompt include:
+"Write me some SQL tests based on the tables in @/api/migrations/001_orders.sql"
+
+
 | Date | What I asked | What I changed after |
 |---|---|---|
 | 2026-12-03 | Why does Node want .js in my TypeScript imports? | Nothing. I learned the NodeNext rule. |
@@ -51,3 +55,6 @@ Database
 2.5c - Run COMMAND #3 and #4
 
 2.6 - Create practice.sql and getting data; use COMMAND #5
+
+REST API
+3 - Create a pool (keeps a connection open for several requests and remains open)

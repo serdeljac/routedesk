@@ -1,6 +1,8 @@
 //Start of the server code
 import express from 'express';
 
+import { pool } from './db/pool.js'
+
 //Simply, the function to be called in another file.
 //This function creates an express app and returns it.
 export function createApp() {
@@ -8,12 +10,11 @@ export function createApp() {
     const app = express();
     app.use(express.json());
 
-    app.get('/api/health', (_req, res) => {
-        res.json(
-            {
-                ok: true
-            }
-        )
+    //REST API endpoint to check the health of the server and database connection
+    //This is the default health check
+    app.get('/api/health', async (_req, res) => {
+        await pool.query('SELECT 1');
+        res.json({ ok: true, db: true });
     });
 
     return app;
