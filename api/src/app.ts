@@ -1,7 +1,7 @@
 //Start of the server code
 import express from 'express';
-
 import { pool } from './db/pool.js'
+import { ordersRouter } from './routes/orders.js'
 
 //Simply, the function to be called in another file.
 //This function creates an express app and returns it.
@@ -16,6 +16,9 @@ export function createApp() {
         await pool.query('SELECT 1');
         res.json({ ok: true, db: true });
     });
+
+    //Name of page, parameters
+    app.use(`/api/orders`, ordersRouter)
 
     return app;
 }

@@ -1,0 +1,16 @@
+@api = http://localhost:3000/api
+
+## Health
+GET {{api}}/health
+
+### All orders
+GET {{api}}/orders
+
+### Pending orders only
+GET {{api}}/orders?status=pending
+
+### Orders on one day (change the date to today)
+GET {{api}}/orders?date=2026-12-03
+
+### Both filters together
+GET {{api}}/orders?status=pending&date=2026-12-03

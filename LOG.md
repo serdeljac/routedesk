@@ -23,17 +23,17 @@ Commands to note:
 
 Order we build:
 
-Set-up and rules
+# Set-up and rules (Install tools, create repo)
 0.1 - Install the basic tools (Node.JS, Docker, VSC Extentions)
 0.2 - Create the Repo in Github
 
-Scaffolding
+# Scaffolding (Two workspaces, connect together)
 1.1 - Create the two workspaces: api and web
 1.2 - Install in 'api' express and typescript, then start/check the server
 1.3 - Install in 'web' vite w/ React.js, then run the page
 1.4 - Connect the 'web' to the 'api' and test
 
-Database
+# Database (Docker file, Migrate SQL, Seed, Practice)
 2.1a - Create a docker file called 'compose.yaml', 
 2.1b - Create a .sql file with a 'CREATE DATABASE' command, then run the server
 
@@ -56,5 +56,7 @@ Database
 
 2.6 - Create practice.sql and getting data; use COMMAND #5
 
-REST API
-3 - Create a pool (keeps a connection open for several requests and remains open)
+# REST API (Create pool connection, add router, mount the router file into app.ts)
+3a - Create a pool (keeps a connection open for several requests and remains open)
+3b - Create a request http file where you can test api requests in VSC instead of a browser
+
