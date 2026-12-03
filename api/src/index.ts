@@ -6,8 +6,6 @@ import { createApp } from './app.js'
 
 
 
-
-//Set default port to 3000 if not specified in the environment variables
 //Fetches the port number, while also validating it
 const port = env.PORT;
 
