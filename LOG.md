@@ -30,5 +30,8 @@ Database
 2.3a - Create two files 'migrate.ts' and 'migrator.ts', add migrate under scripts in package.json
 2.3b - In migrate.ts, fetch the DATABASE_URL from config.ts, and the function from migratior.ts (not yet written)
 2.3c - In migrator.ts, checks if the files has been run before; if it ran it before, then skip it
-     - Migration files must start with a number and sorted to be executed in order properly
-    
+2.3d - Migration files must start with a number and sorted to be executed in order properly
+2.3e - Run *docker compose exec db psql -U routedesk -c "\dt"*
+2.4a - Add two tables connected to eachother in a single .sql file, labeled "001_orders.sql"
+2.4b - Run "npm run migrate -w api", then "docker compose exec db psql -U routedesk -c "\d status_events""
+2.4c - Remember to shut down docker, then start up, then migrate
