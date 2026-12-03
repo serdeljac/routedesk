@@ -14,7 +14,7 @@ Commands to note:
 2) docker compose exec db psql -U routedesk -c "\d status_events"
 3) docker compose exec db psql -U routedesk -c "SELECT count(*) FROM orders;"
 4) docker compose exec db psql -U routedesk -c "SELECT id, address, window_start AT TIME ZONE 'America/Vancouver' AS starts_at FROM orders ORDER BY id LIMIT 5;"
-
+5) Get-Content api\sql\practice.sql -Raw | docker compose exec -T db psql -U routedesk
 
 
 Order we build:
@@ -50,3 +50,4 @@ Database
 2.5b - Add a script ""seed": "tsx --env-file=.env src/db/seed.ts","
 2.5c - Run COMMAND #3 and #4
 
+2.6 - Create practice.sql and getting data; use COMMAND #5
