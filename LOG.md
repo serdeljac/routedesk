@@ -7,12 +7,6 @@ an objectives without needing to spend long periods of time.
 Some Claude helper prompt include:
 "Write me some SQL tests based on the tables in @/api/migrations/001_orders.sql"
 
-
-| Date | What I asked | What I changed after |
-|---|---|---|
-| 2026-12-03 | Why does Node want .js in my TypeScript imports? | Nothing. I learned the NodeNext rule. |
-
-
 Commands to note:
 1) docker compose exec db psql -U routedesk -c "\dt"
 2) docker compose exec db psql -U routedesk -c "\d status_events"
@@ -57,6 +51,10 @@ Order we build:
 2.6 - Create practice.sql and getting data; use COMMAND #5
 
 # REST API (Create pool connection, add router, mount the router file into app.ts)
-3a - Create a pool (keeps a connection open for several requests and remains open)
-3b - Create a request http file where you can test api requests in VSC instead of a browser
+3.1 - Create a pool (keeps a connection open for several requests and remains open)
+
+3.2a - Create filters to find specific data through the pool
+3.2b - Create a request http file where you can test api requests in VSC instead of a browser
+
+3.3 - 
 
